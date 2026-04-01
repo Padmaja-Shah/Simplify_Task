@@ -1,0 +1,13 @@
+--- Testing /ask Endpoint ---
+Query: Is it a good time to buy gold right now?
+Response: Gold has historically been a strong hedge against inflation! You can invest in gold using Simplify Money via digital gold purchase. Would you like to invest?
+Gold Intent detected: True
+
+--- Testing /buy-gold Endpoint ---
+Status: success
+Message: Gold purchase made successfully
+Amount Invested (INR): 10.0
+Gold Credited (grams): 0.001333
+Transaction ID: 3
+
+All tests passed successfully!
